@@ -1,0 +1,8 @@
+"¡Excelente producto, muy rápido! (rating: 5)"
+"El servicio fue regular, tardó en llegar. (rating: 3)"
+"No me gustó para nada, vino roto. (rating: 1)"
+"mal servicio"
+"Muy buena atención al cliente. (rating: 4)"
+"Fatal, no lo recomiendo. (rating: 1)"
+"rating: 5"
+"Cumplió con las expectativas. (rating: 4)"
